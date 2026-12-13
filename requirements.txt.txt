@@ -1,6 +1,0 @@
-pandas>=3.0
-numpy>=1.26
-scikit-learn>=1.4
-seaborn>=0.13
-matplotlib>=3.8
-notebook
